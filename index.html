@@ -20,7 +20,8 @@
     a:hover, a:focus-visible { color: #ffdd55 }
     header { position: relative; isolation: isolate; overflow: hidden; padding: clamp(1.25rem,5vw,3rem);
       border-radius: 1.3rem; border: 1px solid #474673; background: linear-gradient(115deg,#18294c 28%,#402a79 70%,#de5767) }
-    svg { position: absolute; z-index: -1; height: 100%; right: 0; bottom: 0 }
+    svg { position: absolute; z-index: -1; height: 100%; right: 0; bottom: 0;
+      mask-image: linear-gradient(90deg, transparent, black 38%); -webkit-mask-image: linear-gradient(90deg, transparent, black 38%) }
     h1 { font-size: clamp(2.6rem,8vw,4.4rem); line-height: .96; letter-spacing: -.05em;
       font-weight: 950; font-style: italic; margin: .25rem 0 1.8rem; text-shadow: 0 .06em #11162d }
     .email { display: inline-block; padding: .8rem 1.2rem; background: #ffd434; font-weight: 750;
@@ -35,6 +36,7 @@
     footer { border-top: 1px solid #313d59; padding-block: 1.6rem; margin-top: 3rem; font-size: .92rem }
     @media (max-width: 39rem) {
       svg { right: -3.2rem; opacity: .46 }
+      h2 { font-size: 1.55rem; text-wrap: balance }
       nav { gap: .6rem }
       nav div { gap: .9rem }
       nav, main, footer { padding-inline: .5rem }
@@ -50,8 +52,7 @@
       <svg viewBox="0 0 360 300" aria-hidden="true">
         <defs>
           <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff280"/><stop offset="1" stop-color="#ff506c"/></linearGradient>
-          <linearGradient id="fade"><stop stop-color="#18294c"/><stop offset="1" stop-color="#18294c" stop-opacity="0"/></linearGradient>
-        </defs>
+          </defs>
         <circle fill="url(#sun)" cx="225" cy="134" r="95"/>
         <path fill="#44266a" d="M0 183L115 114 185 170 264 149 312 95 360 123V300H0Z"/>
         <path fill="#161c42" d="M0 138L136 183 222 165 265 185 360 133V300H0Z"/>
@@ -59,13 +60,12 @@
         <path fill="none" stroke="#fff" stroke-dasharray="27 18" stroke-width="5" d="M138 304L217 170M306 304L224 170"/>
         <path fill="#ffd434" d="M54 257L181 186 45 248ZM357 241L249 186 357 230Z"/>
         <path fill="#ff536d" d="M0 280L169 189 0 265ZM360 264L253 191 360 251Z"/>
-        <path fill="url(#fade)" d="M0 0H120V300H0Z"/>
       </svg>
       <h1>PLAYER<br><span>SUPPORT</span></h1>
       <a class="email" href="mailto:moutazbaaj@gmail.com?subject=Car%20Runner%20support">Email the developer</a>
     </header>
     <section id="support">
-      <h2>Need help with Car Runner?</h2>
+      <h2>Need help with Car&nbsp;Runner?</h2>
       <p>Write to <a href="mailto:moutazbaaj@gmail.com?subject=Car%20Runner%20support">moutazbaaj@gmail.com</a>.
       Include your iPhone or iPad model, system version, game version and what happened. For a missing reward, include the approximate time, time zone and reward you chose. Leave passwords and personal details out of screenshots.</p>
       <details>
